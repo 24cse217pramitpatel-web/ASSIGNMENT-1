@@ -1,0 +1,59 @@
+Python 3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+
+============================================================================================ RESTART: C:/Users/student/Desktop/24CSE217/Q.py ===========================================================================================
+hello
+
+========================================================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q1.py =========================================================================================
+enter string:pramit
+The string is: pramit
+The reverse of str is : timarp
+
+========================================================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q.py ==========================================================================================
+(10, 20, 30)
+
+========================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q.py ==========================================================
+(10, 20, 30, 40, 50)
+<class 'tuple'>
+10
+20
+30
+40
+50
+
+========================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q3.py =========================================================
+Dictionary Contents
+Traceback (most recent call last):
+  File "C:/Users/student/Desktop/24CSE217/A1,Q3.py", line 8, in <module>
+    for key, value in sudent.items():
+NameError: name 'sudent' is not defined. Did you mean: 'student'?
+
+========================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q3.py =========================================================
+Dictionary Contents
+Traceback (most recent call last):
+  File "C:/Users/student/Desktop/24CSE217/A1,Q3.py", line 9, in <module>
+    print(Key, ":", value)
+NameError: name 'Key' is not defined. Did you mean: 'key'?
+
+========================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q3.py =========================================================
+Dictionary Contents
+RollNo : 101
+Name : Pramit
+Branch : CSE
+CGPA : 8.9
+
+========================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q4.py =========================================================
+Set Elements:
+50
+20
+40
+10
+30
+
+========================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q5.py =========================================================
+Enter first Number:
+========================================================== RESTART: C:/Users/student/Desktop/24CSE217/A1,Q5.py =========================================================
+Enter first Number:20
+Enter second Number:24
+Enter third Number:50
+Greatest Number = 50
